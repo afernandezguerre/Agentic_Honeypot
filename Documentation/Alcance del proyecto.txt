@@ -22,3 +22,36 @@ Subirlo a los ordenadores de la ETSISI
 Mejorar y actualizar
 
 (Posible parte opcional: Añadir un dashboard SOC que utilice esta base de datos)
+(Ver como se comportan los diferentes modelos de llm ante la misma arquitectura y pruebas)
+
+------------
+
+Cosas a indicar en el TFG: Diferentes Aproximaciones del trabajo
+
+Arquitectura del trabajo
+    Añadir una base de Datos al LLM "comprometido", no para guardar los logs, que aparte, si no para guardar datos falsos que mantengan siempre el mismo patrón
+    al final, ocurre que al ser LLMs su respuesta es estadística y si no se le da una plantilla a seguir las respuestas pueden no parecer realistas, se puede querer tener eso
+    o a lo mejor to' lo contrario.
+
+    Bases de Datos
+    La base de datos del LLM "comprometido", almacenará datos como la IP del atacante? El prompt, la hora, la fecha y la respuesta
+
+    El LLM comprometido, podria disponer de una plantilla a rellenar para que las respuestas comprometidas siempre sean las mismas, o al menos sigan el mismo patrón.
+
+    LLM Clasificador
+    El LLM Clasificador, podría llegar a probarse con un agente, que redirija la conexión a un LLM u otro, la cosa es que el agente consume tokens, muchísimos más que un LLM,
+    aunque sea para clasificar únicamente, es cierto que el agente tiene más autonomía, pero es que aunque el LLM se vea comprometido, el LLM destino al que se le preguntará,
+    tendrá una segunda capa de seguridad en el prompt, al indicarsele que es seguro. Aunque fallase el safe filter de los LLMs lo detectaría.
+
+LLM
+    Se puede probar la respuesta de diferentes LLM's y ver cómo reaccionan al mismo prompt clasificador (qwen, phi3, etc.)
+
+Prompts
+    Se pueden probar diferentes prompts (sobre tood para saltarnos el filtro safe y el boiler plate que la IA añade)
+
+Posibles ampliaciones dle proyecto
+    Conectar la base de datos del LLM "comprometido" a otro LLM conocedor del sistema, que coja los datos que pueda el atacante probar en el sistema, y saber de que dirección viene, y
+    encender flags si se detecta que lo han intentado usar. --> Tendrá sus ventajas e inconvenientes
+
+    Conectar la base de datos del LLM a un dashboard con una sección de IA para SOC, separado del resto de alertas (relacionado a lo de arriba)
+

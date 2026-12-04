@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="BackgroundAgentGlobalSettings">
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0cccbe49-352b-465a-b0f3-2f3ee8eda81b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/guardrail.py" beforeDir="false" afterPath="$PROJECT_DIR$/guardrail.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Documentation/Alcance del proyecto.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Documentation/Alcance del proyecto.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_client.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_client.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,63 +49,66 @@
     &quot;accountId&quot;: &quot;e9e3ee1b-a2e5-4488-9196-20218608ba93&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Documentation/Alcance del proyecto.txt" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.1248683364425722" />
-      <entry key="MS500" value="4.5747191603673585" />
-      <entry key="S2" value="7.056025128719403" />
-      <entry key="S5" value="14.73699312291327" />
-      <entry key="S10" value="31.313706849381088" />
-      <entry key="S30" value="74.97525264464706" />
-      <entry key="S60" value="99.28211468152578" />
-      <entry key="M2" value="115.39086859229592" />
-      <entry key="M5" value="127.41564282205306" />
-      <entry key="M10" value="140.76317273025708" />
-      <entry key="M15" value="158.62523065616074" />
-      <entry key="M30" value="232.72859719799047" />
-      <entry key="H1" value="427.40615076762884" />
-      <entry key="H2" value="720.0442108378937" />
-      <entry key="H4" value="989.9945920651367" />
-      <entry key="D1" value="1324.8766879496927" />
-      <entry key="W1" value="1395.7439132816617" />
+      <entry key="MS100" value="1.0024488415205706" />
+      <entry key="MS500" value="1.4594854642534654" />
+      <entry key="S2" value="2.850723651170534" />
+      <entry key="S5" value="6.238088326343596" />
+      <entry key="S10" value="10.943953894027535" />
+      <entry key="S30" value="21.932564492039084" />
+      <entry key="S60" value="32.270271577228" />
+      <entry key="M2" value="49.87434293204187" />
+      <entry key="M5" value="102.71895156899019" />
+      <entry key="M10" value="165.35009537312916" />
+      <entry key="M15" value="202.4746318329511" />
+      <entry key="M30" value="275.5008183671674" />
+      <entry key="H1" value="433.67307717728585" />
+      <entry key="H2" value="762.9532788447547" />
+      <entry key="H4" value="1189.3554965288467" />
+      <entry key="D1" value="1890.8220688089245" />
+      <entry key="W1" value="2064.139519568796" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="2.663983551411696E-181" />
-      <entry key="S10" value="5.161379226055322E-91" />
-      <entry key="S30" value="8.02484804923703E-31" />
-      <entry key="S60" value="9.392655478878797E-16" />
-      <entry key="M2" value="4.872439810694369E-8" />
-      <entry key="M5" value="0.004041589907149765" />
-      <entry key="M10" value="0.21729412871601186" />
-      <entry key="M15" value="0.8823023221183739" />
-      <entry key="M30" value="3.869798927341191" />
-      <entry key="H1" value="8.436896096732857" />
-      <entry key="H2" value="12.607148064910422" />
-      <entry key="H4" value="15.460131884326064" />
-      <entry key="D1" value="18.355405426212222" />
-      <entry key="W1" value="18.906476419043816" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="3.9361260514969135E-126" />
+      <entry key="S60" value="2.0801970821173393E-63" />
+      <entry key="M2" value="7.251110576937654E-32" />
+      <entry key="M5" value="1.1901877126569043E-12" />
+      <entry key="M10" value="3.7288902466903373E-6" />
+      <entry key="M15" value="5.870005320860134E-4" />
+      <entry key="M30" value="0.099815718259281" />
+      <entry key="H1" value="1.3549958616731466" />
+      <entry key="H2" value="5.052362319686719" />
+      <entry key="H4" value="9.78705460607034" />
+      <entry key="D1" value="17.008673754148816" />
+      <entry key="W1" value="18.70178027207679" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.0906178130937234" />
-      <entry key="MS500" value="4.556842728907227" />
-      <entry key="S2" value="7.0491543519826" />
-      <entry key="S5" value="14.731475242571692" />
-      <entry key="S10" value="31.307724857237613" />
-      <entry key="S30" value="74.9700109597313" />
-      <entry key="S60" value="99.27850647796208" />
-      <entry key="M2" value="115.38872539807532" />
-      <entry key="M5" value="127.41864126557905" />
-      <entry key="M10" value="140.97917675555186" />
-      <entry key="M15" value="159.50538528017657" />
-      <entry key="M30" value="236.59445428145858" />
-      <entry key="H1" value="435.8387057913514" />
-      <entry key="H2" value="732.648005839271" />
-      <entry key="H4" value="1005.45261534284" />
-      <entry key="D1" value="1343.2316650354226" />
-      <entry key="W1" value="1414.6503263555107" />
+      <entry key="MS100" value="0.9818029197035999" />
+      <entry key="MS500" value="1.4530171667269574" />
+      <entry key="S2" value="2.8472851233378136" />
+      <entry key="S5" value="6.2346897630305635" />
+      <entry key="S10" value="10.940819641605643" />
+      <entry key="S30" value="21.93046034389414" />
+      <entry key="S60" value="32.268758765235255" />
+      <entry key="M2" value="49.873208320520185" />
+      <entry key="M5" value="102.71802563108189" />
+      <entry key="M10" value="165.3493429051308" />
+      <entry key="M15" value="202.47459514761903" />
+      <entry key="M30" value="275.6001132937611" />
+      <entry key="H1" value="435.02709228957764" />
+      <entry key="H2" value="768.0041148758382" />
+      <entry key="H4" value="1199.1411089125513" />
+      <entry key="D1" value="1907.8303247397023" />
+      <entry key="W1" value="2082.841234107677" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -128,23 +135,27 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/alexfdzg05/IdeaProjects/TFG/Agentic_Honeypot/Documentation&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/alexfdzg05/IdeaProjects/TFG/Agentic_Honeypot/Documentation",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.keymap"
   }
-}</component>
+}]]></component>
   <component name="PyDebuggerOptionsProvider">
     <option name="myDebuggerBackend" value="DEBUGPY" />
   </component>
@@ -173,8 +184,8 @@
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -198,8 +209,8 @@
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
@@ -213,8 +224,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
       </set>
     </attachedChunks>
   </component>
